@@ -389,7 +389,7 @@ button, input, select { font: inherit; }
 <!-- CONFIGURACIÓN -->
 <script>
 const CONFIG = {
-  novia: "YULY",
+  novia: "JULY",
   novio: "JORGE",
   fecha: "2026-12-24T17:00:00-05:00",
   telefono: "573227536857",
