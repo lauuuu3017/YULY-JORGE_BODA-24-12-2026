@@ -392,7 +392,7 @@ const CONFIG = {
   novia: "JULY",
   novio: "JORGE",
   fecha: "2026-12-24T17:00:00-05:00",
-  telefono: "573227536857",
+  telefono: "573504590726",
   ceremonia: "PARROQUIA SAN LAUREANO ",
   direccionCeremonia: "Calle 14 N° 9 - 53",
   horaCeremonia: "5:00 p. m.",
